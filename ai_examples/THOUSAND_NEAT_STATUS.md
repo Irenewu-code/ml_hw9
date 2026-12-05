@@ -1,11 +1,11 @@
-# 千字文工整 AI 示範
+# 千字文工整字稿修正
 
-2026-12-05 補齊 911 字。原稿 50 字及既有 AI 示範 39 字保留；合計涵蓋 InkTrace 千字文的 1000 個字。AI 工整資料夾共 950 字。
+2026-12-05：上一批 911 字雖已補齊，但採用另一套筆畫骨架，部分彎曲、收筆與底稿差異過大。該整批舊版已保留至 `草稿/千字文/工整_舊版_2026-12-05/`，不再作為工整定稿。
 
-新增字稿以 Make Me a Hanzi 筆畫中心線為字形骨架，套用圓筆、輕微起伏、歪斜及接近已確認樣本的大小。這是 AI 近似示範，不是使用者親筆字跡。原稿及潦草字稿未修改。SVG 使用 InkTrace 匯出格式（300×300）；稿紙灰字與格線由 InkTrace 介面呈現，不嵌入墨跡 SVG。
+工整目錄內的這 911 字已改為直接依 InkTrace 的 Noto Sans TC Thin 提示字輪廓描摹，沿用字級、置中與基線 225；加上 4.8px 圓角輪廓擴張及至多 0.32px 的輕微座標變化。這是字型輪廓衍生的 AI 向量示範，不是使用者親筆筆跡，也不含逐筆書寫軌跡。
 
-髪、凊、磻、寔、俶、輶、煒、竝使用對應部件組合筆畫，未以其他字替代。
+原底稿字型缺少「髪」（U+9AEA），該字採用同系列 Noto Sans CJK TC Thin 補足，未以「髮」替代。其他 910 字使用 InkTrace 原始底稿字型。字型來源及授權：InkTrace-Web/fonts/noto_sans_tc_thin.ttf，https://github.com/notofonts/noto-cjk ，SIL OFL 1.1，全文見 licenses/OFL-Noto.txt。
 
-來源：https://github.com/skishore/makemeahanzi （graphics.txt）。Copyright (C) 1999 Arphic Technology Co., Ltd. 衍生字稿依 Arphic Public License 散布，全文見 licenses/ARPHICPL.TXT。修改日期：2026-12-05；修改包含筆畫重繪、縮放、位置、筆寬、細微偏移及路徑簡化。
+既有 39 字 AI 示範及 50 字使用者原稿保留。合計涵蓋千字文 1000 字；工整 AI 目錄 950 字。潦草字稿未修改。底稿灰字與格線用於預覽，未混入墨跡 SVG。
 
-已完成字元集合、XML、畫布範圍與筆畫數檢查；視覺抽查不等於逐字書法鑑定。
+舊版來源與 Arphic 授權仍保留在草稿字檔描述及 licenses/ARPHICPL.TXT。
